@@ -6,7 +6,7 @@ tags: [kalkulus, matematika, limit-fungsi, catatan-belajar]
 math: true
 ---
 
-Hari ini aku merangkum ulang materi dasar kalkulus tentang **Teori Limit Fungsi** (dari modul IMT Universitas Ciputra Makassar). Intinya, limit bukan soal mencari nilai fungsi *tepat* di sebuah titik, melainkan melihat nilai apa yang **didekati** oleh fungsi $f(x)$ ketika variabel $x$ semakin mendekati suatu titik $a$.
+Hari ini aku merangkum ulang materi dasar kalkulus tentang **Teori Limit Fungsi**. Intinya, limit bukan soal mencari nilai fungsi *tepat* di sebuah titik, melainkan melihat nilai apa yang **didekati** oleh fungsi $f(x)$ ketika variabel $x$ semakin mendekati suatu titik $a$.
 
 Secara matematis dituliskan sebagai:
 
@@ -128,12 +128,3 @@ $$
 {: .prompt-warning }
 
 ---
-
-## Checklist Cepat Sebelum Menjawab Soal
-
-- [ ] Sudah mencoba substitusi langsung terlebih dahulu?
-- [ ] Apakah hasilnya bukan bentuk $\frac{0}{0}$?
-- [ ] Jika fungsi potongan, sudah menghitung limit kiri dan kanan?
-- [ ] Jika $\frac{0}{0}$ berbentuk polinom, sudah difaktorkan dan dicoret?
-- [ ] Jika $\frac{0}{0}$ terdapat akar, sudah dikalikan sekawan (pembilang & penyebut)?
-- [ ] Baru lakukan substitusi akhir setelah bentuk sederhana diperoleh.

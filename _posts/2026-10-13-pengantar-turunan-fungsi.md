@@ -1,6 +1,6 @@
 ---
 title: "Catatan Belajar: Pengantar Turunan Fungsi (Derivatives)"
-date: 2026-10-13 01:00:00 +0800
+date: 2026-10-13 00:00:00 +0800
 categories: [Kuliah, Kalkulus]
 tags: [kalkulus, matematika, turunan, derivatives, catatan-belajar]
 math: true
